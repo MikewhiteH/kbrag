@@ -1,0 +1,6 @@
+index/
+__pycache__/
+*.pyc
+.env
+# 你自己的知识库别提交：
+my_kb/
